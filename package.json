@@ -16,11 +16,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/whatsapp-order-manager.git"
+    "url": "https://github.com/NewPyDev/whatsapp-order-manager.git"
   },
-  "homepage": "https://github.com/YOUR_USERNAME/whatsapp-order-manager#readme",
+  "homepage": "https://github.com/NewPyDev/whatsapp-order-manager#readme",
   "bugs": {
-    "url": "https://github.com/YOUR_USERNAME/whatsapp-order-manager/issues"
+    "url": "https://github.com/NewPyDev/whatsapp-order-manager/issues"
   },
   "private": false,
   "scripts": {

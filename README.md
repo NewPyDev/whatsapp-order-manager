@@ -45,7 +45,7 @@ A **commercial-ready, multi-tenant SaaS solution** for e-commerce businesses to 
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/YOUR_USERNAME/whatsapp-order-manager.git
+git clone https://github.com/NewPyDev/whatsapp-order-manager.git
 cd whatsapp-order-manager
 ```
 
@@ -266,7 +266,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 🆘 Support
 
 - **Documentation**: [Full docs available](docs/)
-- **Issues**: [GitHub Issues](https://github.com/YOUR_USERNAME/whatsapp-order-manager/issues)
+- **Issues**: [GitHub Issues](https://github.com/NewPyDev/whatsapp-order-manager/issues)
 - **Email**: support@whatsappordermanager.com
 - **Discord**: [Join our community](https://discord.gg/whatsapp-order-manager)
 

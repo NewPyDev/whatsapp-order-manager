@@ -132,7 +132,7 @@ git add .
 git commit -m "Initial commit: WhatsApp Order Management System"
 
 # Add remote origin (replace with your GitHub repo URL)
-git remote add origin https://github.com/YOUR_USERNAME/whatsapp-order-manager.git
+git remote add origin https://github.com/NewPyDev/whatsapp-order-manager.git
 
 # Push to GitHub
 git branch -M main
@@ -155,7 +155,7 @@ git push -u origin main
 
 3. **Push Code**
    ```bash
-   git remote add origin https://github.com/YOUR_USERNAME/whatsapp-order-manager.git
+   git remote add origin https://github.com/NewPyDev/whatsapp-order-manager.git
    git branch -M main
    git push -u origin main
    ```
@@ -329,7 +329,7 @@ npm run build
 ### Support Resources
 - [Next.js Documentation](https://nextjs.org/docs)
 - [Vercel Documentation](https://vercel.com/docs)
-- [GitHub Issues](https://github.com/YOUR_USERNAME/whatsapp-order-manager/issues)
+- [GitHub Issues](https://github.com/NewPyDev/whatsapp-order-manager/issues)
 
 ---
 
